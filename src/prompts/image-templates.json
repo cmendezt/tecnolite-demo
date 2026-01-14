@@ -1,0 +1,44 @@
+{
+  "description": "Prompt templates for Gemini image generation. Customize these based on desired output.",
+  "styles": {
+    "calido": {
+      "description": "Iluminación cálida y acogedora",
+      "prompt": "warm ambient outdoor lighting, golden hour atmosphere, cozy garden illumination, warm white LED lights 2700K-3000K"
+    },
+    "moderno": {
+      "description": "Iluminación moderna y contemporánea",
+      "prompt": "modern LED outdoor lighting, contemporary landscape design, clean lines, minimalist fixtures, cool white accent lights"
+    },
+    "minimalista": {
+      "description": "Iluminación sutil y minimalista",
+      "prompt": "subtle minimalist outdoor lighting, understated elegance, simple hidden fixtures, indirect illumination"
+    },
+    "festivo": {
+      "description": "Iluminación festiva y colorida",
+      "prompt": "festive string lights, party atmosphere, colorful garden lighting, celebration mood, fairy lights in trees"
+    },
+    "seguridad": {
+      "description": "Iluminación enfocada en seguridad",
+      "prompt": "security focused lighting, bright pathway lights, motion sensor style, safety illumination, high visibility"
+    }
+  },
+  "zones": {
+    "camino": {
+      "description": "Iluminación de caminos y senderos",
+      "prompt": "pathway lighting, walkway illumination, ground-level fixtures along paths, bollard lights"
+    },
+    "plantas": {
+      "description": "Iluminación para resaltar plantas y vegetación",
+      "prompt": "accent lighting on plants and vegetation, uplighting on trees, botanical highlights, garden spotlights"
+    },
+    "fachada": {
+      "description": "Iluminación de fachada y arquitectura",
+      "prompt": "facade lighting, architectural illumination, wall wash lighting, building accent, grazing lights"
+    },
+    "zona_social": {
+      "description": "Iluminación para áreas sociales",
+      "prompt": "patio lighting, outdoor living space illumination, dining area lights, entertainment zone, pergola string lights"
+    }
+  },
+  "basePrompt": "Transform this garden/patio photograph by adding professional outdoor lighting. Maintain the original layout and composition of the space. Create an evening/night atmosphere with the lighting on. Make it look like a professional landscape lighting installation. Photorealistic quality, high detail."
+}

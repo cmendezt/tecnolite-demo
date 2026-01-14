@@ -1,0 +1,127 @@
+{
+  "lastUpdated": "2026-01-08T00:00:00.000Z",
+  "source": "manual",
+  "count": 12,
+  "products": [
+    {
+      "id": "1",
+      "name": "Lámpara Solar Estaca LED Cálida",
+      "imageUrl": "https://tecnolite.mx/medias/H-800-1.jpg",
+      "productUrl": "https://tecnolite.mx/productos/exterior",
+      "category": "exterior",
+      "style": ["calido", "minimalista"],
+      "zone": ["camino", "plantas"],
+      "benefit": "Sin instalación eléctrica, carga solar"
+    },
+    {
+      "id": "2",
+      "name": "Reflector LED 30W IP65",
+      "imageUrl": "https://tecnolite.mx/medias/FL-30-1.jpg",
+      "productUrl": "https://tecnolite.mx/productos/exterior",
+      "category": "exterior",
+      "style": ["moderno", "seguridad"],
+      "zone": ["fachada", "zona_social"],
+      "benefit": "Alta potencia, resistente al agua"
+    },
+    {
+      "id": "3",
+      "name": "Spot Empotrable Piso LED",
+      "imageUrl": "https://tecnolite.mx/medias/YD-100-1.jpg",
+      "productUrl": "https://tecnolite.mx/productos/exterior",
+      "category": "exterior",
+      "style": ["moderno", "minimalista"],
+      "zone": ["camino", "fachada"],
+      "benefit": "Discreto, iluminación direccional"
+    },
+    {
+      "id": "4",
+      "name": "Farol Solar Decorativo",
+      "imageUrl": "https://tecnolite.mx/medias/H-850-1.jpg",
+      "productUrl": "https://tecnolite.mx/productos/exterior",
+      "category": "exterior",
+      "style": ["calido", "festivo"],
+      "zone": ["zona_social", "camino"],
+      "benefit": "Estilo clásico, ecológico"
+    },
+    {
+      "id": "5",
+      "name": "Tira LED RGB Exterior 5m",
+      "imageUrl": "https://tecnolite.mx/medias/TL-35-1.jpg",
+      "productUrl": "https://tecnolite.mx/productos/smart-home",
+      "category": "smart",
+      "style": ["festivo", "moderno"],
+      "zone": ["zona_social", "fachada"],
+      "benefit": "Colores personalizables, control WiFi"
+    },
+    {
+      "id": "6",
+      "name": "Lámpara Poste Solar 2m",
+      "imageUrl": "https://tecnolite.mx/medias/H-900-1.jpg",
+      "productUrl": "https://tecnolite.mx/productos/exterior",
+      "category": "exterior",
+      "style": ["calido", "seguridad"],
+      "zone": ["camino", "zona_social"],
+      "benefit": "Iluminación amplia, altura ideal"
+    },
+    {
+      "id": "7",
+      "name": "Aplique Pared Exterior LED",
+      "imageUrl": "https://tecnolite.mx/medias/WL-200-1.jpg",
+      "productUrl": "https://tecnolite.mx/productos/exterior",
+      "category": "exterior",
+      "style": ["moderno", "minimalista"],
+      "zone": ["fachada", "zona_social"],
+      "benefit": "Diseño contemporáneo, bajo consumo"
+    },
+    {
+      "id": "8",
+      "name": "Reflector con Sensor Movimiento",
+      "imageUrl": "https://tecnolite.mx/medias/FL-50S-1.jpg",
+      "productUrl": "https://tecnolite.mx/productos/exterior",
+      "category": "exterior",
+      "style": ["seguridad"],
+      "zone": ["fachada", "camino"],
+      "benefit": "Activación automática, ahorro energía"
+    },
+    {
+      "id": "9",
+      "name": "Guirnalda LED Solar 10m",
+      "imageUrl": "https://tecnolite.mx/medias/GL-100-1.jpg",
+      "productUrl": "https://tecnolite.mx/productos/exterior",
+      "category": "exterior",
+      "style": ["festivo", "calido"],
+      "zone": ["zona_social", "plantas"],
+      "benefit": "Ambiente acogedor, fácil instalación"
+    },
+    {
+      "id": "10",
+      "name": "Spotlight Jardín LED Ajustable",
+      "imageUrl": "https://tecnolite.mx/medias/SP-30-1.jpg",
+      "productUrl": "https://tecnolite.mx/productos/exterior",
+      "category": "exterior",
+      "style": ["moderno", "minimalista"],
+      "zone": ["plantas", "fachada"],
+      "benefit": "Ángulo ajustable, resistente"
+    },
+    {
+      "id": "11",
+      "name": "Lámpara Colgante Exterior",
+      "imageUrl": "https://tecnolite.mx/medias/PL-40-1.jpg",
+      "productUrl": "https://tecnolite.mx/productos/exterior",
+      "category": "exterior",
+      "style": ["calido", "festivo"],
+      "zone": ["zona_social"],
+      "benefit": "Ideal para pérgolas y terrazas"
+    },
+    {
+      "id": "12",
+      "name": "Balizas LED Camino Set x4",
+      "imageUrl": "https://tecnolite.mx/medias/BL-04-1.jpg",
+      "productUrl": "https://tecnolite.mx/productos/exterior",
+      "category": "exterior",
+      "style": ["minimalista", "seguridad"],
+      "zone": ["camino"],
+      "benefit": "Set completo, bajo perfil"
+    }
+  ]
+}
